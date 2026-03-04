@@ -12,16 +12,18 @@ export interface PageMeta {
 // Base site configuration
 export const siteConfig = {
   name: heroConfig.name,
-  title: 'Sleek Portfolio',
-  description: 'Sleek Portfolio Template by @Ramxcodes',
-  url: process.env.NEXT_PUBLIC_URL || 'http://localhost:3000',
+  title:
+    'Samyak Thool – Full-Stack Developer | React, Next.js, Node.js, MongoDB',
+  description:
+    'Portfolio of Samyak Thool, a Full-Stack Developer with 1.8 years of experience building efficient, user-friendly applications and scalable RESTful APIs using React, Next.js, Node.js, and MongoDB. Explore real-world projects, work experience, and technical skills.',
+  url: process.env.NEXT_PUBLIC_URL || 'https://samthool.in',
   ogImage: '/meta/opengraph-image.png',
   author: {
     name: about.name,
-    twitter: '@ramxcodes',
-    github: 'ramxcodes',
-    linkedin: 'ramxcodes',
-    email: 'ramxcodes@gmail.com',
+    twitter: '',
+    github: 'SamThool',
+    linkedin: 'samyak-thool',
+    email: 'samthool@outlook.com',
   },
   keywords: [
     'portfolio',
@@ -31,6 +33,10 @@ export const siteConfig = {
     'nextjs',
     'typescript',
     'web development',
+    'mern',
+    'node.js',
+    'samyak thool',
+    'sam thool',
     heroConfig.name.toLowerCase(),
   ],
 };

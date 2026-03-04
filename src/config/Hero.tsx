@@ -26,7 +26,7 @@
 import Github from '@/components/svgs/Github';
 import LinkedIn from '@/components/svgs/LinkedIn';
 import Mail from '@/components/svgs/Mail';
-import X from '@/components/svgs/X';
+import Website from '@/components/svgs/Website';
 import Bun from '@/components/technologies/Bun';
 import JavaScript from '@/components/technologies/JavaScript';
 import MongoDB from '@/components/technologies/MongoDB';
@@ -53,14 +53,14 @@ export const skillComponents = {
 
 export const heroConfig = {
   // Personal Information
-  name: 'Ram',
-  title: 'A Full Stack web developer.',
+  name: 'Samyak Sanjay Thool',
+  title: 'Full-Stack Developer',
   avatar: '/assets/logo.png',
 
   // Skills Configuration
   skills: [
     {
-      name: 'Typescript',
+      name: 'TypeScript',
       href: 'https://www.typescriptlang.org/',
       component: 'TypeScript',
     },
@@ -75,21 +75,21 @@ export const heroConfig = {
       component: 'NextJs',
     },
     {
-      name: 'Bun',
-      href: 'https://bun.sh/',
-      component: 'Bun',
+      name: 'Node.js',
+      href: 'https://nodejs.org/',
+      component: 'NodeJs',
     },
     {
-      name: 'PostgreSQL',
-      href: 'https://www.postgresql.org/',
-      component: 'PostgreSQL',
+      name: 'MongoDB',
+      href: 'https://www.mongodb.com/',
+      component: 'MongoDB',
     },
   ],
 
   // Description Configuration
   description: {
     template:
-      'I build interactive web apps using {skills:0}, {skills:1}, {skills:2}, {skills:3} and {skills:4}. With a focus on <b>UI</b> design. Enthusiastic about <b>Three.js</b>, driven by a keen eye for design.',
+      "I'm a full-stack developer with 1.8 years of experience building scalable web applications using {skills:0}, {skills:1}, {skills:2}, {skills:3} and {skills:4}. I focus on clean, responsive UIs, robust RESTful APIs, and reliable deployments.",
   },
 
   // Buttons Configuration
@@ -112,23 +112,23 @@ export const heroConfig = {
 // Social Links Configuration
 export const socialLinks = [
   {
-    name: 'X',
-    href: 'https://x.com/ramxcodes',
-    icon: <X />,
-  },
-  {
     name: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/ramxcodes/',
+    href: 'https://www.linkedin.com/in/samyak-thool/',
     icon: <LinkedIn />,
   },
   {
-    name: 'Github',
-    href: 'https://github.com/ramxcodes',
+    name: 'GitHub',
+    href: 'https://github.com/SamThool',
     icon: <Github />,
   },
   {
+    name: 'Portfolio',
+    href: 'https://samthool.vercel.app/',
+    icon: <Website />,
+  },
+  {
     name: 'Email',
-    href: 'mailto:ramxcodes@gmail.com',
+    href: 'mailto:samthool@outlook.com',
     icon: <Mail />,
   },
 ];

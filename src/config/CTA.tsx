@@ -11,9 +11,10 @@ export const ctaConfig = {
   profileAlt: 'Profile',
 
   // CTA button settings
-  linkText: 'Book a Free Call',
-  calLink: 'ramxcodes/meeting',
+  linkText: 'Get in touch',
+  calLink: '/contact',
 
   // Pre-text message
-  preText: "Hey, you scrolled this far, let's talk.",
+  preText:
+    'Have an opportunity, project, or idea in mind? Get in touch and let’s talk.',
 };

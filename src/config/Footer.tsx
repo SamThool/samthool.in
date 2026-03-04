@@ -1,5 +1,5 @@
 export const footerConfig = {
-  developer: 'Ramxcodes',
+  developer: 'Samyak Thool',
   text: 'Design & Developed by',
   copyright: 'All rights reserved.',
 };

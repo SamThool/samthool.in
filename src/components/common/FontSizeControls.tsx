@@ -19,11 +19,15 @@ export default function FontSizeControls() {
 
   // Load font size from localStorage on mount
   useEffect(() => {
-    const savedFontSize = localStorage.getItem('blog-font-size');
-    if (savedFontSize) {
-      const size = parseInt(savedFontSize, 10);
-      setFontSize(size);
-      applyFontSize(size);
+    try {
+      const savedFontSize = localStorage.getItem('blog-font-size');
+      if (savedFontSize) {
+        const size = parseInt(savedFontSize, 10);
+        setFontSize(size);
+        applyFontSize(size);
+      }
+    } catch {
+      // localStorage not available (SSR or restricted environment)
     }
   }, []);
 
@@ -42,7 +46,11 @@ export default function FontSizeControls() {
     const clampedSize = Math.max(12, Math.min(24, newSize));
     setFontSize(clampedSize);
     applyFontSize(clampedSize);
-    localStorage.setItem('blog-font-size', clampedSize.toString());
+    try {
+      localStorage.setItem('blog-font-size', clampedSize.toString());
+    } catch {
+      // localStorage not available
+    }
   };
 
   const handleIncrease = () => {

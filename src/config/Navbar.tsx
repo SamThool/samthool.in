@@ -6,7 +6,7 @@ export interface NavItem {
 export const navbarConfig = {
   logo: {
     src: '/assets/logo.png',
-    alt: 'logo',
+    alt: 'Samyak Thool logo',
     width: 100,
     height: 100,
   },
@@ -16,12 +16,12 @@ export const navbarConfig = {
       href: '/work-experience',
     },
     {
-      label: 'Blogs',
-      href: '/blog',
-    },
-    {
       label: 'Projects',
       href: '/projects',
+    },
+    {
+      label: 'Contact',
+      href: '/contact',
     },
   ] as NavItem[],
 };
