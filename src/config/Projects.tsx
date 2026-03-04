@@ -28,7 +28,7 @@ export const projects: Project[] = [
     title: 'Smiles Delivery',
     description:
       'Online cake and chocolate ordering platform with secure payments and email notifications.',
-    image: '/project/smiles-delivery.png',
+    image: '/project/smiles delivery preview.png',
     link: 'https://smiles-delivery-client-git-master-samthools-projects.vercel.app/',
     technologies: [
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
@@ -48,7 +48,7 @@ export const projects: Project[] = [
   {
     title: 'Sunil Cargo',
     description: 'Website for a cargo and logistics service provider.',
-    image: '/project/sunil-cargo.png',
+    image: '/project/sunil cargo preview.png',
     link: 'https://www.sunilcargo.in/',
     technologies: [
       { name: 'React', icon: <ReactIcon key="react" /> },
@@ -66,7 +66,7 @@ export const projects: Project[] = [
     title: 'Chat App',
     description:
       'Real-time chat application with authentication and live messaging using Socket.io.',
-    image: '/project/chat-app.png',
+    image: '/project/chatty app preview.png',
     link: 'https://chatty-app-yjlu.onrender.com/login',
     technologies: [
       { name: 'React', icon: <ReactIcon key="react" /> },
@@ -87,7 +87,7 @@ export const projects: Project[] = [
     title: 'Animated Portfolio',
     description:
       'Personal portfolio showcasing projects with smooth animations.',
-    image: '/project/portfolio.png',
+    image: '/project/animated portfolio preview.png',
     link: 'https://samthool.vercel.app/',
     technologies: [
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
@@ -105,7 +105,7 @@ export const projects: Project[] = [
   {
     title: 'XPAN',
     description: 'Watch e-commerce website currently in development.',
-    image: '/project/xpan.png',
+    image: '/project/xpan app preview.png',
     link: '',
     technologies: [
       { name: 'React', icon: <ReactIcon key="react" /> },

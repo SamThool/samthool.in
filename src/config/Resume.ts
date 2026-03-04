@@ -1,3 +1,3 @@
 export const resumeConfig = {
-  url: '/resume/samyak-thool-resume.pdf',
+  url: 'https://drive.google.com/file/d/1kQISXnyldldgv5JPDzgF0L7c-RUcfB6I/preview',
 };
