@@ -89,7 +89,7 @@ export const heroConfig = {
   // Description Configuration
   description: {
     template:
-      "I'm a full-stack developer with 1.8 years of experience building scalable web applications using {skills:0}, {skills:1}, {skills:2}, {skills:3} and {skills:4}. I focus on clean, responsive UIs, robust RESTful APIs, and reliable deployments.",
+      "I'm a full-stack developer with 2.3 years of experience building scalable web applications using {skills:0}, {skills:1}, {skills:2}, {skills:3} and {skills:4}. I focus on clean, responsive UIs, robust RESTful APIs, and reliable deployments.",
   },
 
   // Buttons Configuration
