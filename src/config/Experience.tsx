@@ -47,7 +47,7 @@ export const experiences: Experience[] = [
       'Implemented responsive user interfaces and integrated backend services for a smooth user experience.',
       'Integrated payment gateways and handled deployment and hosting using Vercel and Render.',
     ],
-    startDate: 'May 2024',
+    startDate: 'JAN 2024',
     endDate: 'Present',
     technologies: [
       {
